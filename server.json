@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theluckystrike/cloudflare-network-status-mcp",
   "title": "Cloudflare Network Status MCP",
-  "description": "Live Cloudflare global edge status, PoP and core service health, incident timelines, and maintenances.",
+  "description": "Live Cloudflare global edge status, PoP and service health, incident timelines, and maintenances.",
   "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/cloudflare-network-status-mcp",
